@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://modern-dent.pro/sitemap.xml
+Host: modern-dent.pro
