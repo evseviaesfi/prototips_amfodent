@@ -19,7 +19,7 @@
     box.className = 'cookie-bar';
     box.setAttribute('role', 'region');
     box.setAttribute('aria-label', 'Уведомление о cookie');
-    box.innerHTML = '<p>Сайт использует cookie и сервис «Яндекс.Метрика», чтобы понимать, как им пользуются. Подробнее в <a href="privacy.html">Политике конфиденциальности</a>.</p>' +
+    box.innerHTML = '<p>Мы используем файлы cookie, чтобы сайт работал корректно и становился удобнее. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="privacy.html">Политикой конфиденциальности</a>.</p>' +
       '<div class="cookie-actions"><button type="button" class="btn btn-volt" data-c="all">Принять</button>' +
       '<button type="button" class="btn cookie-min" data-c="min">Только необходимые</button></div>';
     box.addEventListener('click', function (ev) {
