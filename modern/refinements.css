@@ -387,3 +387,15 @@ footer .med-warning { grid-column: 1 / -1; width: 100%; margin: 0; }
   .ds td:nth-child(2)::before { content: "MODERN"; }
   .ds td:nth-child(3)::before { content: "Переходник"; }
 }
+
+/* Cookie-уведомление и ссылки на политику */
+.cookie-bar { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60; max-width: 760px; margin: 0 auto; display: flex; gap: 14px 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 14px 18px; background: #0b111b; border: 1px solid #36516f; border-radius: 8px; color: #dbe7f5; box-shadow: 0 12px 32px rgb(0 0 0 / .35); font-size: 13.5px; line-height: 1.45; }
+.cookie-bar p { flex: 1 1 320px; margin: 0; }
+.cookie-bar a { color: #abcefb; text-decoration: underline; }
+.cookie-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.cookie-bar .btn { min-height: 44px; padding: 10px 18px; font-size: 14px; }
+.cookie-min { background: transparent; border-color: #4b6584; color: #dbe7f5; }
+.cookie-min:hover { border-color: #8db4e6; }
+.foot-privacy { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; }
+.foot-privacy button { background: none; border: 0; padding: 0; min-height: 44px; font: inherit; color: #abcefb; text-decoration: underline; cursor: pointer; }
+#request .req-note a { text-decoration: underline; color: #084eb9; }
